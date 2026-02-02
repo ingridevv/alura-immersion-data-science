@@ -6,7 +6,7 @@
 ## 📝 Descrição
 Este projeto é o resultado prático da minha participação na **Imersão Dados da Alura (Edição 2026)**.
 
-Diferente do escopo padrão da imersão, optei por aplicar os conhecimentos adquiridos em um cenário de alta complexidade utilizando o Dataset do [!E-commerce Brasileiro (Olist)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) disponível no Kaggle. Esta escolha teve como objetivo tangibilizar o aprendizado através de um pipeline real de Engenharia de Dados, enfrentando desafios de limpeza, modelagem e visualização de dados operacionais reais.
+Diferente do escopo padrão da imersão, optei por aplicar os conhecimentos adquiridos em um cenário de alta complexidade utilizando o Dataset do [E-commerce Brasileiro (Olist)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) disponível no Kaggle. Esta escolha teve como objetivo tangibilizar o aprendizado através de um pipeline real de Engenharia de Dados, enfrentando desafios de limpeza, modelagem e visualização de dados operacionais reais.
 
 A aplicação transforma dados brutos em um dashboard executivo, focando em métricas de eficiência logística, sazonalidade e funil de vendas.
 
